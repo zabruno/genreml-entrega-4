@@ -1,4 +1,4 @@
-"""Reproduce el modelo elegido en la Entrega 3 y exporta lo que usa la app. Misma semilla, misma partición."""
+"""Reentrena la configuración de la Entrega 3 con semilla 42 y exporta los artefactos de la app."""
 import json, time, numpy as np, pandas as pd, warnings
 warnings.filterwarnings("ignore")
 from sklearn.compose import ColumnTransformer

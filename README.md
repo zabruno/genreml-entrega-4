@@ -46,7 +46,7 @@ curl -L "https://drive.usercontent.google.com/download?id=1peoa_CazOdTVAIDC10R1M
 python build_app.py
 ```
 
-El CSV queda fuera de Git. `python entrenar.py` sirve para reentrenar y exportar los artefactos. Si cambiás la fuente, revisá también los mapas de familias y las cifras del análisis histórico en `build_app.py`. La variable `STREAMLIT_URL` permite apuntar el iframe a otro despliegue.
+El CSV queda fuera de Git. `python entrenar.py` sirve para reentrenar y exportar los artefactos. La demo conserva el bosque compartido, evaluado sobre 17.949 pistas. La partición que genera el script actual con el CSV disponible reserva 18.040 pistas; al reentrenar se recalculan las métricas. Si cambiás la fuente, revisá también los mapas de familias y las cifras del análisis histórico en `build_app.py`. La variable `STREAMLIT_URL` permite apuntar el iframe a otro despliegue.
 
 ## Entregas anteriores
 
